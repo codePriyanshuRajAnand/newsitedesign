@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All India Packers & Movers - Redesign Proposal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .quote-form-bg {
+            /* Trustworthy, professional deep blue */
+            background-color: #1a365d;
+        }
+        .accent-color {
+            /* Action-oriented, bright orange/gold */
+            background-color: #f6ad55;
+            color: #1a365d;
+        }
+        .text-accent { color: #f6ad55; }
+        .shadow-trust { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-gray-800">
+                <span class="text-accent">All India</span> Movers
+            </div>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#services" class="text-gray-600 hover:text-accent transition duration-300">Services</a>
+                <a href="#about" class="text-gray-600 hover:text-accent transition duration-300">Why Us</a>
+                <a href="#testimonials" class="text-gray-600 hover:text-accent transition duration-300">Testimonials</a>
+                <a href="#contact" class="text-gray-600 hover:text-accent transition duration-300">Contact</a>
+                <a href="tel:+917091878001" class="text-white bg-green-500 px-4 py-1 rounded-full hover:bg-green-600 transition duration-300">Call Now: +91 70918 78001</a>
+            </nav>
+            <button class="md:hidden text-gray-600 hover:text-accent">
+                <!-- Hamburger Icon -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section (Focus on Trust and Immediate Action) -->
+    <section class="relative bg-gray-100 py-12 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+            <!-- Left Side: Value Proposition -->
+            <div class="space-y-6">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-gray-900">
+                    <span class="text-accent">Stress-Free</span> Relocation, <br>Nationwide Trust.
+                </h1>
+                <p class="text-lg text-gray-600">
+                    India's most trusted partner for home, office, and vehicle shifting. Get instant price estimates and guaranteed safety for your goods.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#quote-form" class="w-full sm:w-auto accent-color font-bold py-3 px-8 rounded-lg text-lg text-center shadow-lg transform hover:scale-105 transition duration-300">
+                        Get An Instant Quote
+                    </a>
+                    <a href="#services" class="w-full sm:w-auto bg-white border border-gray-300 text-gray-800 font-semibold py-3 px-8 rounded-lg text-lg text-center hover:bg-gray-100 transition duration-300">
+                        View All Services
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side: Quick Quote Form (Conversion Focus) -->
+            <div id="quote-form" class="quote-form-bg p-6 md:p-8 rounded-xl shadow-2xl">
+                <h2 class="text-2xl font-bold text-white mb-6 text-center">Your Move Starts Here.</h2>
+                <form class="space-y-4">
+                    <div>
+                        <input type="text" placeholder="Your Name" class="w-full px-4 py-3 rounded-md focus:outline-none focus:ring-2 focus:ring-accent" required>
+                    </div>
+                    <div>
+                        <input type="tel" placeholder="Mobile Number" class="w-full px-4 py-3 rounded-md focus:outline-none focus:ring-2 focus:ring-accent" required>
+                    </div>
+                    <div>
+                        <select class="w-full px-4 py-3 rounded-md focus:outline-none focus:ring-2 focus:ring-accent text-gray-600" required>
+                            <option value="" disabled selected>Select Move Type</option>
+                            <option value="home">Household Shifting</option>
+                            <option value="office">Corporate Office Shifting</option>
+                            <option value="car">Car / Bike Transportation</option>
+                            <option value="warehouse">Warehousing</option>
+                        </select>
+                    </div>
+                    <div>
+                        <input type="text" placeholder="Pickup City / State" class="w-full px-4 py-3 rounded-md focus:outline-none focus:ring-2 focus:ring-accent" required>
+                    </div>
+                    <div>
+                        <input type="text" placeholder="Destination City / State" class="w-full px-4 py-3 rounded-md focus:outline-none focus:ring-2 focus:ring-accent" required>
+                    </div>
+                    <button type="submit" class="w-full accent-color font-bold py-3 rounded-md text-lg hover:bg-opacity-90 transition duration-300">
+                        Request Free Price Estimate
+                    </button>
+                    <p class="text-sm text-gray-300 text-center mt-4">No hidden fees. Get your quote in minutes.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Core Moving Services</h2>
+            <p class="text-xl text-gray-500 mb-12 max-w-3xl mx-auto">Providing comprehensive, hassle-free solutions for every relocation need.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <!-- Service Card 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-trust hover:shadow-xl transition duration-300 border-t-4 border-accent">
+                    <div class="text-4xl mb-4 text-accent">🏠</div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Household Shifting</h3>
+                    <p class="text-gray-500 text-sm">Safe and professional packing, loading, and setup of all your personal effects.</p>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-trust hover:shadow-xl transition duration-300 border-t-4 border-accent">
+                    <div class="text-4xl mb-4 text-accent">🏢</div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Corporate Relocation</h3>
+                    <p class="text-gray-500 text-sm">Seamless office moves with minimal downtime for your business operations.</p>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-trust hover:shadow-xl transition duration-300 border-t-4 border-accent">
+                    <div class="text-4xl mb-4 text-accent">🚗</div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Vehicle Transportation</h3>
+                    <p class="text-gray-500 text-sm">Reliable and insured transport for your car or bike across India.</p>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="bg-white p-6 rounded-lg shadow-trust hover:shadow-xl transition duration-300 border-t-4 border-accent">
+                    <div class="text-4xl mb-4 text-accent">📦</div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Warehousing & Storage</h3>
+                    <p class="text-gray-500 text-sm">Short-term or long-term secure, clean, and insured storage facilities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Trust Section -->
+    <section id="about" class="py-16 md:py-24 quote-form-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">The All India Advantage: Experience & Trust</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Stat 1 -->
+                <div class="text-center p-6 border border-gray-600 rounded-xl hover:bg-gray-700/30 transition duration-300">
+                    <p class="text-5xl font-extrabold text-accent">15+</p>
+                    <p class="text-xl font-semibold mt-2">Years of Experience</p>
+                    <p class="text-gray-300 text-sm">A pioneer in the Indian moving industry.</p>
+                </div>
+                <!-- Stat 2 -->
+                <div class="text-center p-6 border border-gray-600 rounded-xl hover:bg-gray-700/30 transition duration-300">
+                    <p class="text-5xl font-extrabold text-accent">100+</p>
+                    <p class="text-xl font-semibold mt-2">Self-Owned Vehicles</p>
+                    <p class="text-gray-300 text-sm">Ensuring seamless transportation and on-time delivery.</p>
+                </div>
+                <!-- Stat 3 -->
+                <div class="text-center p-6 border border-gray-600 rounded-xl hover:bg-gray-700/30 transition duration-300">
+                    <p class="text-5xl font-extrabold text-accent">Pan-India</p>
+                    <p class="text-xl font-semibold mt-2">Service Network</p>
+                    <p class="text-gray-300 text-sm">Branches in all major cities for nationwide relocation.</p>
+                </div>
+            </div>
+
+            <div class="mt-16 text-center">
+                <p class="text-2xl font-semibold text-accent mb-4">We are the trusted name because we guarantee:</p>
+                <ul class="text-lg space-y-2 text-gray-200 inline-block text-left">
+                    <li>✅ Professionally trained, in-house packing crew.</li>
+                    <li>✅ High-quality, reusable packing materials for zero damage.</li>
+                    <li>✅ Transparent pricing with GST compliance (GSTIN: 20DMBPK2614C1ZY).</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 md:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What Our Clients Say</h2>
+            <p class="text-xl text-gray-500 mb-12 max-w-3xl mx-auto">Real experiences from satisfied customers across India.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-accent">
+                    <p class="italic text-gray-600">"Excellent service! Good experience, good packing, and time-to-time response. The best packer and mover in Ranchi."</p>
+                    <div class="mt-4 text-right font-semibold text-gray-800">- Lalan Turi, Ranchi</div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-accent">
+                    <p class="italic text-gray-600">"Very professional and reliable. They handled my office shifting seamlessly with minimal disruption. Highly recommended."</p>
+                    <div class="mt-4 text-right font-semibold text-gray-800">- Priya Sharma, Corporate Client</div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-accent">
+                    <p class="italic text-gray-600">"I moved my household goods from Ranchi to Bangalore. Everything arrived safely and on time. Truly a trusted name."</p>
+                    <div class="mt-4 text-right font-semibold text-gray-800">- Manish Sharma, Intercity Relocation</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="quote-form-bg py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-4 gap-8 text-white">
+
+            <!-- Col 1: Logo & Mission -->
+            <div>
+                <h3 class="text-2xl font-bold text-accent mb-4">All India Movers</h3>
+                <p class="text-sm text-gray-300">Committed to providing the safest, most efficient, and most affordable relocation services nationwide.</p>
+            </div>
+
+            <!-- Col 2: Quick Links -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4 border-b border-accent/50 pb-1">Quick Links</h4>
+                <ul class="space-y-2 text-sm text-gray-300">
+                    <li><a href="#services" class="hover:text-accent transition duration-300">Our Services</a></li>
+                    <li><a href="#about" class="hover:text-accent transition duration-300">Why Choose Us</a></li>
+                    <li><a href="#" class="hover:text-accent transition duration-300">Pay Online</a></li>
+                    <li><a href="#" class="hover:text-accent transition duration-300">FAQs</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Services -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4 border-b border-accent/50 pb-1">Popular Services</h4>
+                <ul class="space-y-2 text-sm text-gray-300">
+                    <li>Household Shifting</li>
+                    <li>Car Transportation</li>
+                    <li>Corporate Moving</li>
+                    <li>Secure Warehousing</li>
+                </ul>
+            </div>
+
+            <!-- Col 4: Contact Info -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4 border-b border-accent/50 pb-1">Get In Touch</h4>
+                <p class="text-sm text-gray-300 mb-2">Dumardaga, H.B. Road, Booty, Ranchi, Jharkhand 835217</p>
+                <p class="text-sm mb-1">📞 <span class="font-semibold text-accent">+91 70918 78001</span></p>
+                <p class="text-sm">✉️ info@allindiapckersandmovers.in</p>
+            </div>
+
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 pt-6 border-t border-gray-700 text-center">
+            <p class="text-sm text-gray-400">Copyright © 2024 All rights reserved All India Packers and Movers.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for smooth scrolling (for navigation)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple form submission handler (for demo purposes)
+        document.getElementById('quote-form').querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert("Quote Request Submitted! A new website like this would handle the form submission professionally.");
+        });
+    </script>
+</body>
+</html>
